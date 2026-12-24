@@ -17,13 +17,13 @@
 <td width="33%" align="center" valign="top">
 <a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="88"></a>
 <br><b><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></b><br>
-<sub>⚡ GKI · KernelSU-Next · SUSFS · BORE + ADIOS · exec gate</sub><br><br>
+<sub>⚡ GKI · KernelSU-Next · SUSFS · NoMount · BORE + ADIOS · calmer sleep · exec gate</sub><br><br>
 <img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&color=16a34a&label=release" alt="release">
 </td>
 <td width="33%" align="center" valign="top">
 <a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="88"></a>
 <br><b><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></b><br>
-<sub>🧬 Zygisk API v5 + ZN API v4 · crash and boot-loop guard · ≈605 KB</sub><br><br>
+<sub>🧬 Zygisk API v5 + ZN API v4 · hiding · crash and boot-loop guard · ≈690 KB</sub><br><br>
 <img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&color=16a34a&label=release" alt="release">
 </td>
 <td width="33%" align="center" valign="top">
