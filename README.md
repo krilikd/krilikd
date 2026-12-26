@@ -1,6 +1,7 @@
 <p align="center">
-<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a1.svg" alt="Dima Krylov, founder of KRILIKD Factory" width="65%" align="top"></a><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a2.svg" alt="AutoSystemBoost" width="22.5%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_a3.svg" alt="KRILIKD Factory" width="12.5%" align="top"></a>
-<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b1.svg" alt="KRILIKD Factory" width="55%" align="top"></a><a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b2.svg" alt="KRILIKD Kernel" width="15%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b3.svg" alt="KRILIKD Factory" width="12.5%" align="top"></a><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero_b4.svg" alt="KriZygisk" width="17.5%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_a1.svg" alt="Dima Krylov, founder of KRILIKD Factory" width="67.421%" align="top"></a><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_a2.svg" alt="KriZygisk" width="17.5%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_a3.svg" alt="KRILIKD Factory" width="15.078%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_b1.svg" alt="KRILIKD Factory" width="52.187%" align="top"></a><a href="https://github.com/krilikd-factory/KriSUFS"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_b2.svg" alt="KriSUFS" width="17.5%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_b3.svg" alt="KRILIKD Factory" width="12.968%" align="top"></a><a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_b4.svg" alt="KRINTEGRITY" width="17.343%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_c1.svg" alt="KRILIKD Factory" width="57.734%" align="top"></a><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_c2.svg" alt="KRILIKD Kernel" width="18.437%" align="top"></a><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_c3.svg" alt="AutoSystemBoost" width="18.437%" align="top"></a><a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/hero5_c4.svg" alt="KRILIKD Factory" width="5.39%" align="top"></a>
 </p>
 
 <p align="center">
@@ -14,33 +15,49 @@
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="88"></a>
-<br><b><a href="https://github.com/krilikd-factory/KRILIKD-kernel">KRILIKD Kernel</a></b><br>
-<sub>⚡ GKI · KernelSU-Next · SUSFS · NoMount · BORE + ADIOS · calmer sleep · exec gate</sub><br><br>
-<img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-kernel?style=flat-square&color=16a34a&label=release" alt="release">
+<td align="center"><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_kernel.png" alt="KRILIKD Kernel" width="72"></a><br><sub><code>KERNEL&nbsp;SPACE</code></sub></td>
+<td width="100%">
+<b><a href="https://github.com/krilikd-factory/KRILIKD-KERNEL">KRILIKD Kernel</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KRILIKD-KERNEL?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
+<br><sub>⚡ Custom GKI kernels for OnePlus: KernelSU-Next, SUSFS, BORE + ADIOS, the exec gate.</sub>
 </td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="88"></a>
-<br><b><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></b><br>
-<sub>🧬 Zygisk API v5 + ZN API v4 · hiding · crash and boot-loop guard · ≈690 KB</sub><br><br>
-<img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&color=16a34a&label=release" alt="release">
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/krilikd-factory/KriSUFS"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krisufs.png" alt="KriSUFS" width="72"></a><br><sub><code>ROOT&nbsp;HIDING</code></sub></td>
+<td width="100%">
+<b><a href="https://github.com/krilikd-factory/KriSUFS">KriSUFS</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KriSUFS"><img src="https://img.shields.io/badge/source-GitHub-6b7280?style=flat-square" alt="source on GitHub"></a>
+<br><sub>👁 Lean SUSFS root hiding for KernelSU: mounts, paths, maps, uname.</sub>
 </td>
-<td width="33%" align="center" valign="top">
-<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="88"></a>
-<br><b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b><br>
-<sub>🛸 Smart mode · native governor · DSP · thermal · honest diagnostics</sub><br><br>
-<img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=flat-square&color=16a34a&label=%E2%98%85" alt="stars">
-<img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=flat-square&color=0f766e&label=%E2%AC%87" alt="downloads">
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krizygisk.png" alt="KriZygisk" width="72"></a><br><sub><code>ZYGOTE&nbsp;RUNTIME</code></sub></td>
+<td width="100%">
+<b><a href="https://github.com/krilikd-factory/KriZygisk">KriZygisk</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KriZygisk/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/KriZygisk?style=flat-square&label=release&color=16a34a" alt="latest release"></a>
+<br><sub>🧬 One Zygisk for both module APIs on every root manager.</sub>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_krintegrity.png" alt="KRINTEGRITY" width="72"></a><br><sub><code>ATTESTATION</code></sub></td>
+<td width="100%">
+<b><a href="https://github.com/krilikd-factory/KRINTEGRITY">KRINTEGRITY</a></b> &nbsp;<a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://img.shields.io/badge/source-GitHub-6b7280?style=flat-square" alt="source on GitHub"></a>
+<br><sub>🔑 Play Integrity, keystore attestation and root hiding in one module.</sub>
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/icon_asb.png" alt="AutoSystemBoost" width="72"></a><br><sub><code>SYSTEM&nbsp;SERVICE</code></sub></td>
+<td width="100%">
+<b><a href="https://github.com/krilikd-factory/AutoSystemBoost">AutoSystemBoost</a></b> &nbsp;<a href="https://github.com/krilikd-factory/AutoSystemBoost/releases/latest"><img src="https://img.shields.io/github/v/release/krilikd-factory/AutoSystemBoost?style=flat-square&label=release&color=16a34a" alt="latest release"></a> <a href="https://github.com/krilikd-factory/AutoSystemBoost/stargazers"><img src="https://img.shields.io/github/stars/krilikd-factory/AutoSystemBoost?style=flat-square&color=16a34a&label=%E2%98%85" alt="stars"></a> <a href="https://github.com/krilikd-factory/AutoSystemBoost/releases"><img src="https://img.shields.io/github/downloads/krilikd-factory/AutoSystemBoost/total?style=flat-square&color=0f766e&label=%E2%AC%87" alt="downloads"></a>
+<br><sub>🛸 Adaptive tuning for OnePlus: Smart mode that learns your day.</sub>
 </td>
 </tr>
 </table>
 
 <p align="center">
-<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_top.svg" alt="One system: the full stack" width="100%" align="top"></a>
-<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_asb.svg" alt="AutoSystemBoost" width="100%" align="top"></a>
-<a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kz.svg" alt="KriZygisk" width="100%" align="top"></a>
-<a href="https://github.com/krilikd-factory/KRILIKD-kernel"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_top.svg" alt="One system: the full stack" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/AutoSystemBoost"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_asb.svg" alt="AutoSystemBoost" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KRINTEGRITY"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_krintegrity.svg" alt="KRINTEGRITY" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KriZygisk"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_kz.svg" alt="KriZygisk" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KriSUFS"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_krisufs.svg" alt="KriSUFS" width="100%" align="top"></a>
+<a href="https://github.com/krilikd-factory/KRILIKD-KERNEL"><img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/links/stack5_kernel.svg" alt="KRILIKD Kernel" width="100%" align="top"></a>
 </p>
 
 ### 🧰 Toolbox
@@ -75,12 +92,12 @@ I am ready to be entrusted with the inner workings of larger houses: complex cod
 ### 🏅 Honours
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, Keeper of the Pillars, Master of Light, OnePlus Lodge" width="100%">
+  <img src="https://raw.githubusercontent.com/krilikd-factory/AutoSystemBoost/main/docs/assets/brand/medals.svg" alt="Honours: Grand Architect, All-Seeing Kernel, The Warded Eye, Keeper of the Pillars, Keeper of the Key, Master of Light, OnePlus Lodge" width="100%">
 </p>
 
 ### 💚 Support my work
 
-<p align="center"><sub>KRILIKD Kernel, KriZygisk and AutoSystemBoost are built and tested in my free time. If they help you, you can support their development.</sub></p>
+<p align="center"><sub>KRILIKD Kernel, KriSUFS, KriZygisk, KRINTEGRITY and AutoSystemBoost are built and tested in my free time. If they help you, you can support their development.</sub></p>
 
 <p align="center">
   <a href="https://paypal.me/lugaru46"><img src="https://img.shields.io/badge/PayPal-Support-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"></a>
